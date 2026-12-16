@@ -8,9 +8,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:090B18,50:172A52,100:542A70&text=L.G.%20DHESIKAA&fontSize=48&fontColor=EAF6FF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20DATA%20SCIENCE&descSize=13&descAlignY=58&animation=fadeIn" />
 
-<h3>B.TECH-ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</h3>
+<h3>B.TECH — ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=62E6FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Data+Analytics;UI%2FUX+Design;Augmented+%26+Virtual+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=62E6FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Data+Analytics;UI%2FUX+Design;Augmented+Reality+%26+Virtual+Reality" />
 
 </div>
 
@@ -23,27 +23,21 @@
 <div align="center">
 
 <h3>PROGRAMMING LANGUAGES</h3>
-
 <img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" />
 
 <h3>AI · MACHINE LEARNING · DATA ANALYTICS</h3>
-
 <img src="https://skillicons.dev/icons?i=python&theme=dark" />
 
 <h3>FRONTEND DEVELOPMENT</h3>
-
 <img src="https://skillicons.dev/icons?i=react,html,css,js&theme=dark" />
 
 <h3>BACKEND & DATABASE</h3>
-
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
 
 <h3>DESIGN & IMMERSIVE TECHNOLOGIES</h3>
-
 <img src="https://skillicons.dev/icons?i=figma,unity&theme=dark" />
 
 <h3>DEVELOPMENT TOOLS & PLATFORMS</h3>
-
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
@@ -188,7 +182,7 @@ B.Tech. — Artificial Intelligence and Data Science
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=indhulakshesika-glitch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090B18&title_color=62E6FF&icon_color=BB86FC&text_color=EAF6FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=indhulakshesika-glitch&show_icons=true&hide=contribs&theme=tokyonight&hide_border=true&bg_color=090B18&title_color=62E6FF&icon_color=BB86FC&text_color=EAF6FF" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=indhulakshesika-glitch&layout=compact&theme=tokyonight&hide_border=true&bg_color=090B18&title_color=62E6FF&text_color=EAF6FF" />
 
